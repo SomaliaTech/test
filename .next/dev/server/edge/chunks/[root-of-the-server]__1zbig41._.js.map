@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 16, "column": 0}, "map": {"version":3,"sources":["file:///Users/husseinmursal/Desktop/Developer/code/Nextjs/hingaad_agency/middleware.ts"],"sourcesContent":["import createMiddleware from \"next-intl/middleware\";\n\nexport default createMiddleware({\n  locales: [\"so\", \"en\"],\n  defaultLocale: \"so\",\n  localePrefix: \"always\",\n});\n\nexport const config = {\n  matcher: [\"/((?!api|_next|.*\\\\..*).*)\"],\n};\n"],"names":["locales","defaultLocale","localePrefix","config","matcher"],"mappings":";;;;;;AAAA;;uCAEe,IAAA,yMAAgB,EAAC;IAC9BA,SAAS;QAAC;QAAM;KAAK;IACrBC,eAAe;IACfC,cAAc;AAChB;AAEO,MAAMC,SAAS;IACpBC,SAAS;QAAC;KAA6B;AACzC"}}]
+}

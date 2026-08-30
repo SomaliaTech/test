@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/husseinmursal/Desktop/Developer/code/Nextjs/hingaad_agency/src/app/layout.tsx"],"sourcesContent":["import { notFound, redirect } from \"next/navigation\";\n\nexport function generateStaticParams() {\n  return [{ locale: \"so\" }, { locale: \"en\" }];\n}\n\nexport default async function RootPage({\n  params,\n}: {\n  params: Promise<{ locale?: string }>;\n}) {\n  const { locale } = await params;\n  \n  if (!locale || locale === \"root\") {\n    redirect(\"/so\");\n  }\n\n  notFound();\n}\n"],"names":["generateStaticParams","locale","RootPage","params"],"mappings":";;;;;;AAAA;AAAA;;AAEO,SAASA;IACd,OAAO;QAAC;YAAEC,QAAQ;QAAK;QAAG;YAAEA,QAAQ;QAAK;KAAE;AAC7C;AAEe,eAAeC,SAAS,EACrCC,MAAM,EAGP;IACC,MAAM,EAAEF,MAAM,EAAE,GAAG,MAAME;IAEzB,IAAI,CAACF,UAAUA,WAAW,QAAQ;QAChC,IAAA,iMAAQ,EAAC;IACX;IAEA,IAAA,iMAAQ;AACV"}}]
+}
